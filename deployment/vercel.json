@@ -1,0 +1,26 @@
+# Vercel Deployment Configuration
+# Deploy: vercel --prod
+
+# Build settings
+build:
+  env:
+    NEXT_PUBLIC_API_URL: $BACKEND_URL
+    NEXT_PUBLIC_RAZORPAY_KEY: $RAZORPAY_KEY
+    NEXT_PUBLIC_GOOGLE_MAPS_API_KEY: $GOOGLE_MAPS_KEY
+
+# Routes
+routes:
+  - src: /api/(.*)
+    dest: $BACKEND_URL/$1
+    
+  - src: /(.*)
+    dest: /$1
+
+# Headers
+headers:
+  - source: /api/(.*)
+    headers:
+      - key: Access-Control-Allow-Origin
+        value: "*"
+      - key: Access-Control-Allow-Methods
+        value: GET,POST,PUT,DELETE,OPTIONS

@@ -1,0 +1,58 @@
+{
+  "name": "evenuo-backend",
+  "version": "1.0.0",
+  "description": "Evenuo Backend API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "evenuo",
+    "backend",
+    "api"
+  ],
+  "author": "Team Evenuo",
+  "license": "MIT",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.19.1",
+    "axios": "^1.6.5",
+    "bcryptjs": "^2.4.3",
+    "bull": "^4.12.2",
+    "chart.js": "^4.4.1",
+    "connect-redis": "^7.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-session": "^1.18.0",
+    "express-validator": "^7.0.1",
+    "firebase-admin": "^12.0.0",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.1.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "node-cache": "^5.1.2",
+    "nodemailer": "^6.9.8",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.11.3",
+    "qrcode": "^1.5.3",
+    "razorpay": "^2.9.2",
+    "redis": "^4.6.13",
+    "sharp": "^0.33.2",
+    "socket.io": "^4.6.1",
+    "speakeasy": "^2.0.0",
+    "stripe": "^14.14.0",
+    "twilio": "^5.0.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.3"
+  }
+}

@@ -1,0 +1,49 @@
+# Render Deployment Configuration for Backend
+# Deploy: Connect GitHub repo to Render
+
+# Service: Web Service
+name: evenuo-backend
+type: web
+env: node
+region: oregon
+plan: starter
+
+# Build command
+buildCommand: npm install
+
+# Start command  
+startCommand: npm start
+
+# Environment variables (set in Render dashboard)
+envVars:
+  - key: NODE_ENV
+    value: production
+  - key: PORT
+    value: 5000
+  - key: DB_HOST
+    sync: false
+  - key: DB_PORT
+    value: 5432
+  - key: DB_NAME
+    sync: false
+  - key: DB_USER
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  - key: JWT_SECRET
+    generateValue: true
+  - key: RAZORPAY_KEY_ID
+    sync: false
+  - key: RAZORPAY_KEY_SECRET
+    sync: false
+  - key: AI_SERVICE_URL
+    sync: false
+  - key: FRONTEND_URL
+    sync: false
+
+# Health check
+healthCheckPath: /health
+
+# Auto-deploy
+autoDeploy: true
+branch: main
